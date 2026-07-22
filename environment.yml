@@ -1,0 +1,10 @@
+name: port-git-repo
+channels:
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+    - colorama
+    - tqdm
+prefix: /home/biswa/anaconda3/envs/port-git-repo
